@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 1000" width="680" height="1000" role="img" aria-label="lls大本营团队海报">
+  <title>lls大本营团队海报</title>
+  <desc>蓝色竖版海报，含团队LOGO、口号、六名成员与分工、团队愿景和内部约定。</desc>
+  <rect x="40" y="40" width="600" height="920" rx="32" fill="#0C447C"/>
+  <rect x="56" y="56" width="568" height="888" rx="24" fill="none" stroke="#85B7EB" stroke-width="2"/>
+  <path d="M340 92 L440 128 V218 C440 280 396 322 340 350 C284 322 240 280 240 218 V128 Z" fill="#1D9E75"/>
+  <path d="M340 108 L424 138 V218 C424 268 388 304 340 330 C292 304 256 268 256 218 V138 Z" fill="none" stroke="#E1F5EE" stroke-width="3"/>
+  <text x="340" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="6" fill="#FFFFFF">LLS</text>
+  <text x="340" y="248" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="500" fill="#FFFFFF">大本营</text>
+  <text x="340" y="392" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="42" font-weight="500" fill="#FFFFFF">lls大本营</text>
+  <text x="340" y="430" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="400" fill="#B5D4F4">六人一营 · 实战必赢</text>
+  <line x1="100" y1="455" x2="580" y2="455" stroke="#85B7EB" stroke-width="1"/>
+  <text x="90" y="495" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#5DCAA5">团队成员</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <circle cx="112" cy="540" r="16" fill="#1D9E75"/>
+    <text x="112" y="546" text-anchor="middle" font-size="16" fill="#FFFFFF">龚</text>
+    <text x="140" y="538" font-size="18" fill="#FFFFFF">龚昕圪</text>
+    <text x="140" y="558" font-size="12" fill="#B5D4F4">组长</text>
+    <circle cx="372" cy="540" r="16" fill="#1D9E75"/>
+    <text x="372" y="546" text-anchor="middle" font-size="16" fill="#FFFFFF">戴</text>
+    <text x="400" y="538" font-size="18" fill="#FFFFFF">戴玉勋</text>
+    <text x="400" y="558" font-size="12" fill="#B5D4F4">技术支持</text>
+    <circle cx="112" cy="600" r="16" fill="#1D9E75"/>
+    <text x="112" y="606" text-anchor="middle" font-size="16" fill="#FFFFFF">陈</text>
+    <text x="140" y="598" font-size="18" fill="#FFFFFF">陈志勇</text>
+    <text x="140" y="618" font-size="12" fill="#B5D4F4">组员</text>
+    <circle cx="372" cy="600" r="16" fill="#1D9E75"/>
+    <text x="372" y="606" text-anchor="middle" font-size="16" fill="#FFFFFF">李</text>
+    <text x="400" y="598" font-size="18" fill="#FFFFFF">李俊饴</text>
+    <text x="400" y="618" font-size="12" fill="#B5D4F4">组员</text>
+    <circle cx="112" cy="660" r="16" fill="#1D9E75"/>
+    <text x="112" y="666" text-anchor="middle" font-size="16" fill="#FFFFFF">雷</text>
+    <text x="140" y="658" font-size="18" fill="#FFFFFF">雷晓东</text>
+    <text x="140" y="678" font-size="12" fill="#B5D4F4">组员</text>
+    <circle cx="372" cy="660" r="16" fill="#1D9E75"/>
+    <text x="372" y="666" text-anchor="middle" font-size="16" fill="#FFFFFF">赵</text>
+    <text x="400" y="658" font-size="18" fill="#FFFFFF">赵安民</text>
+    <text x="400" y="678" font-size="12" fill="#B5D4F4">组员</text>
+  </g>
+  <text x="90" y="706" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#5DCAA5">团队愿景</text>
+  <text x="90" y="736" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#E6F1FB">把课堂任务做成能上线、能演示、能说清楚的项目；</text>
+  <text x="90" y="758" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#E6F1FB">六个人各司其职，专业又职业。</text>
+  <text x="90" y="792" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#5DCAA5">内部约定</text>
+  <text x="90" y="822" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#E6F1FB">分工明确 · 每日站会 · 任务认领 · Git 规范</text>
+  <text x="90" y="846" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" fill="#E6F1FB">按时提交 · 文档同步 · 遇到问题先查再问</text>
+  <rect x="56" y="880" width="568" height="64" rx="16" fill="#1D9E75"/>
+  <text x="340" y="922" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="32" font-weight="500" fill="#FFFFFF">lls，冲！</text>
+</svg>

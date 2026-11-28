@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="lls大本营团队LOGO">
+  <title>lls大本营团队LOGO</title>
+  <desc>蓝色圆角背景上的青色盾牌，中间是LLS字母和大本营文字，下方有六圆点代表六名成员。</desc>
+  <rect x="40" y="40" width="600" height="600" rx="96" fill="#0C447C"/>
+  <path d="M340 150 L520 220 V370 C520 470 450 540 340 585 C230 540 160 470 160 370 V220 Z" fill="#1D9E75"/>
+  <path d="M340 172 L498 232 V370 C498 455 438 517 340 558 C242 517 182 455 182 370 V232 Z" fill="none" stroke="#E1F5EE" stroke-width="4"/>
+  <text x="340" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="140" font-weight="700" letter-spacing="8" fill="#FFFFFF">LLS</text>
+  <text x="340" y="430" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="62" font-weight="500" fill="#FFFFFF">大本营</text>
+  <g fill="#E1F5EE">
+    <circle cx="220" cy="492" r="9"/>
+    <circle cx="272" cy="492" r="9"/>
+    <circle cx="324" cy="492" r="9"/>
+    <circle cx="376" cy="492" r="9"/>
+    <circle cx="428" cy="492" r="9"/>
+    <circle cx="480" cy="492" r="9"/>
+  </g>
+  <text x="340" y="558" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="400" fill="#E6F1FB">六人一营 · 实战必赢</text>
+</svg>

@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F5F5F5', flexDirection: 'row', gap: 32, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: 340, height: 540, background: '#041133', padding: 32, flexDirection: 'column', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 72, fontWeight: 'bold', color: '#1D9E75', lineHeight: 1 }}>01</Text>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#F5F5F5' }}>关于我们</Text>
+    <Text style={{ fontSize: 16, color: '#85B7EB' }}>Who we are</Text>
+  </Box>
+  <Box style={{ flex: 1, height: 540, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#081F5C' }}>一个队名，一个目标，六个人</Text>
+    <Box style={{ height: 1, background: '#D4D7E0', marginTop: 16, marginBottom: 8 }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'center', padding: 16, borderBottom: '1px solid #D4D7E0' }}>
+      <Text style={{ width: 140, fontSize: 18, color: '#737FA1' }}>队名</Text>
+      <Text style={{ fontSize: 20, color: '#20346B' }}>lls大本营</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', padding: 16, borderBottom: '1px solid #D4D7E0' }}>
+      <Text style={{ width: 140, fontSize: 18, color: '#737FA1' }}>口号</Text>
+      <Text style={{ fontSize: 20, color: '#20346B', fontWeight: 'bold' }}>六人一营，实战必赢</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', padding: 16, borderBottom: '1px solid #D4D7E0' }}>
+      <Text style={{ width: 140, fontSize: 18, color: '#737FA1' }}>愿景</Text>
+      <Text style={{ flex: 1, fontSize: 20, color: '#20346B' }}>把课堂任务做成能上线、能演示、能说清楚的项目</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', padding: 16 }}>
+      <Text style={{ width: 140, fontSize: 18, color: '#737FA1' }}>编制</Text>
+      <Text style={{ fontSize: 20, color: '#20346B' }}>6 人 · 组长 1 · 技术支持 1 · 组员 4</Text>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>lls大本营 · Day 2</Text>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>02</Text>
+  </Box>
+</Slide>

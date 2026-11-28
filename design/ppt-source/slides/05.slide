@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F5F5F5', flexDirection: 'column', fontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#081F5C' }}>协作规则</Text>
+  <Box style={{ height: 1, background: '#D4D7E0', marginTop: 16, marginBottom: 32 }} />
+  <Box style={{ flexDirection: 'row', alignItems: 'center', height: 260 }}>
+    <Box style={{ width: 250, height: 260, background: '#ECECEC', padding: 20, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#334EAC', lineHeight: 1 }}>01</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#081F5C', marginTop: 24 }}>任务认领</Text>
+      <Text style={{ fontSize: 18, color: '#20346B', marginTop: 16, lineHeight: 1.6 }}>群内认领，谁领谁负责</Text>
+    </Box>
+    <Text style={{ width: 40, textAlign: 'center', fontSize: 32, color: '#334EAC' }}>→</Text>
+    <Box style={{ width: 250, height: 260, background: '#ECECEC', padding: 20, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#334EAC', lineHeight: 1 }}>02</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#081F5C', marginTop: 24 }}>执行推进</Text>
+      <Text style={{ fontSize: 18, color: '#20346B', marginTop: 16, lineHeight: 1.6 }}>按分工推进，不拖到截止</Text>
+    </Box>
+    <Text style={{ width: 40, textAlign: 'center', fontSize: 32, color: '#334EAC' }}>→</Text>
+    <Box style={{ width: 250, height: 260, background: '#ECECEC', padding: 20, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#334EAC', lineHeight: 1 }}>03</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#081F5C', marginTop: 24 }}>同步检查</Text>
+      <Text style={{ fontSize: 18, color: '#20346B', marginTop: 16, lineHeight: 1.6 }}>每日站会，卡点及时说</Text>
+    </Box>
+    <Text style={{ width: 40, textAlign: 'center', fontSize: 32, color: '#334EAC' }}>→</Text>
+    <Box style={{ width: 250, height: 260, background: '#ECECEC', padding: 20, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#334EAC', lineHeight: 1 }}>04</Text>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#081F5C', marginTop: 24 }}>提交复盘</Text>
+      <Text style={{ fontSize: 18, color: '#20346B', marginTop: 16, lineHeight: 1.6 }}>贴链接截图，文档同步更新</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 56, background: '#27707F', paddingLeft: 20, paddingRight: 20, marginTop: 32, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>输出：按时提交 · 文档同步 · 遇到问题先查再问</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>lls大本营 · Day 2</Text>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>05</Text>
+  </Box>
+</Slide>

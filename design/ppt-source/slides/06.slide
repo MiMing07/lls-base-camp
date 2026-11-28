@@ -1,0 +1,5 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#041133', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', fontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#F5F5F5', textAlign: 'center', lineHeight: 1.2 }}>六人一营，实战必赢</Text>
+  <Text style={{ fontSize: 32, color: '#B5D4F4', marginTop: 24 }}>lls大本营</Text>
+  <Text style={{ fontSize: 18, color: '#E6F1FB', marginTop: 64, textAlign: 'center', lineHeight: 1.8 }}>龚昕圪 · 戴玉勋 · 陈志勇<br />李俊饴 · 雷晓东 · 赵安民</Text>
+</Slide>

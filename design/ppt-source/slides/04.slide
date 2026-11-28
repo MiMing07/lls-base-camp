@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F5F5F5', flexDirection: 'row', gap: 40, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ width: 620, height: 520, background: '#041133', borderRadius: 8, alignItems: 'center', justifyContent: 'center' }}>
+    <svg width={360} height={360} viewBox='0 0 680 680'>
+      <path d='M340 150 L520 220 V370 C520 470 450 540 340 585 C230 540 160 470 160 370 V220 Z' fill='#1D9E75' />
+      <path d='M340 172 L498 232 V370 C498 455 438 517 340 558 C242 517 182 455 182 370 V232 Z' fill='none' stroke='#E1F5EE' strokeWidth='4' />
+      <text x='340' y='350' textAnchor='middle' fontFamily='Arial' fontSize='140' fontWeight='bold' letterSpacing='8' fill='#FFFFFF'>LLS</text>
+      <text x='340' y='430' textAnchor='middle' fontFamily='Microsoft YaHei' fontSize='62' fill='#FFFFFF'>大本营</text>
+      <g fill='#E1F5EE'>
+        <circle cx='220' cy='492' r='9' />
+        <circle cx='272' cy='492' r='9' />
+        <circle cx='324' cy='492' r='9' />
+        <circle cx='376' cy='492' r='9' />
+        <circle cx='428' cy='492' r='9' />
+        <circle cx='480' cy='492' r='9' />
+      </g>
+      <text x='340' y='558' textAnchor='middle' fontFamily='Microsoft YaHei' fontSize='28' fill='#E6F1FB'>六人一营 · 实战必赢</text>
+    </svg>
+  </Box>
+  <Box style={{ flex: 1, height: 520, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#081F5C' }}>视觉标识</Text>
+    <Box style={{ height: 1, background: '#D4D7E0', marginTop: 16, marginBottom: 24 }} />
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', marginBottom: 24 }}>
+      <Box style={{ width: 10, height: 10, borderRadius: 5, background: '#1D9E75', marginTop: 8 }} />
+      <Text style={{ flex: 1, marginLeft: 16, fontSize: 18, color: '#20346B', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>盾牌</span>：代表“大本营”，寓意稳固与守护</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', marginBottom: 24 }}>
+      <Box style={{ width: 10, height: 10, borderRadius: 5, background: '#1D9E75', marginTop: 8 }} />
+      <Text style={{ flex: 1, marginLeft: 16, fontSize: 18, color: '#20346B', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>LLS</span>：队名缩写，也是六个人的共同代号</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', marginBottom: 24 }}>
+      <Box style={{ width: 10, height: 10, borderRadius: 5, background: '#1D9E75', marginTop: 8 }} />
+      <Text style={{ flex: 1, marginLeft: 16, fontSize: 18, color: '#20346B', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>六圆点</span>：六名成员，一个都不少</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start' }}>
+      <Box style={{ width: 10, height: 10, borderRadius: 5, background: '#1D9E75', marginTop: 8 }} />
+      <Text style={{ flex: 1, marginLeft: 16, fontSize: 18, color: '#20346B', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>蓝绿配色</span>：专业冷静，加上年轻活力</Text>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>lls大本营 · Day 2</Text>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>04</Text>
+  </Box>
+</Slide>

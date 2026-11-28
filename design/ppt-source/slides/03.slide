@@ -1,0 +1,62 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F5F5F5', flexDirection: 'column', fontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#081F5C' }}>成员与分工</Text>
+  <Box style={{ height: 1, background: '#D4D7E0', marginTop: 16, marginBottom: 24 }} />
+  <Box style={{ flexDirection: 'row', gap: 24, height: 380, alignItems: 'flex-start' }}>
+    <Box style={{ width: 360, height: 380, background: '#041133', padding: 24, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#F5F5F5', marginBottom: 32 }}>核心组</Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#1D9E75', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 20, color: '#FFFFFF' }}>龚</Text>
+        </Box>
+        <Box style={{ marginLeft: 16 }}>
+          <Text style={{ fontSize: 20, color: '#FFFFFF' }}>龚昕圪</Text>
+          <Text style={{ fontSize: 14, color: '#85B7EB', marginTop: 4 }}>组长 · 进度与对外沟通</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#1D9E75', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 20, color: '#FFFFFF' }}>戴</Text>
+        </Box>
+        <Box style={{ marginLeft: 16 }}>
+          <Text style={{ fontSize: 20, color: '#FFFFFF' }}>戴玉勋</Text>
+          <Text style={{ fontSize: 14, color: '#85B7EB', marginTop: 4 }}>技术支持 · 环境与部署</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 420, height: 380, background: '#ECECEC', padding: 24, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#081F5C', marginBottom: 32 }}>开发组</Text>
+      <Box style={{ flexDirection: 'row', gap: 24, marginBottom: 24 }}>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 20, color: '#20346B' }}>陈志勇</Text>
+          <Text style={{ fontSize: 14, color: '#737FA1', marginTop: 4 }}>组员</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 20, color: '#20346B' }}>李俊饴</Text>
+          <Text style={{ fontSize: 14, color: '#737FA1', marginTop: 4 }}>组员</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', gap: 24, marginBottom: 24 }}>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 20, color: '#20346B' }}>雷晓东</Text>
+          <Text style={{ fontSize: 14, color: '#737FA1', marginTop: 4 }}>组员</Text>
+        </Box>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 20, color: '#20346B' }}>赵安民</Text>
+          <Text style={{ fontSize: 14, color: '#737FA1', marginTop: 4 }}>组员</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#20346B', lineHeight: 1.6 }}>按任务认领开发、文档、测试与展示工作。</Text>
+    </Box>
+    <Box style={{ width: 320, height: 380, background: '#ECECEC', padding: 24, borderRadius: 8, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#081F5C', marginBottom: 32 }}>协作方式</Text>
+      <Text style={{ fontSize: 18, color: '#20346B', lineHeight: 1.8 }}>每日 10 分钟站会<br />任务群内认领<br />完成即贴链接或截图<br />合并前至少一人检查</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 56, background: '#334EAC', paddingLeft: 20, paddingRight: 20, marginTop: 24, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>结论：六人一营，各司其职</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 60, right: 60, bottom: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>lls大本营 · Day 2</Text>
+    <Text style={{ fontSize: 14, color: '#737FA1' }}>03</Text>
+  </Box>
+</Slide>
